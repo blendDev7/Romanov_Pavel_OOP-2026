@@ -1,0 +1,7 @@
+﻿  Application.cpp
+  FixedLevelsStrategy.cpp
+  InputSystem.cpp
+  Создание кода...
+LINK : warning LNK4300: "/INCREMENTAL" игнорируется, так как входной модуль содержит метаданные ASAN
+Application.obj : warning LNK4075: не учитывается "/EDITANDCONTINUE" из-за спецификации "/INCREMENTAL:NO"
+  OOP_LAB_WORK_1.vcxproj -> R:\Programming\OOP_LAB_WORK_1\x64\Debug\OOP_LAB_WORK_1.exe
